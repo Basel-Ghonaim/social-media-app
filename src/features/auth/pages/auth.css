@@ -1,0 +1,124 @@
+/* الخلفية العامة */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Arial", sans-serif;
+}
+
+/* الحاوية التي تحتوي الفورم */
+.form-wrapper {
+  width: 560px;
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.4s ease;
+}
+
+/* البطاقة لكل Form */
+.auth-card {
+  width: 100%;
+  padding: 40px 30px;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+/* العنوان */
+.auth-card h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.input-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.input-container div:first-child,
+.input-container div:nth-child(4) {
+  grid-column: 1/ 3;
+}
+
+/* الحقول */
+
+.auth-field {
+  display: grid;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-input-failed {
+  border: 1px solid #ff0033;
+}
+
+.auth-input-failed::placeholder {
+  color: #ff0033;
+}
+
+.auth-error-message {
+  color: #ff0033;
+  margin-top: 5px;
+  font-size: 14px;
+  display: flex;
+}
+
+.auth-input:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 8px rgba(118, 75, 162, 0.4);
+}
+
+/* الزر */
+.auth-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-btn:hover {
+  background: #667eea;
+}
+
+/* النص السفلي */
+.switch-text {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.switch-link {
+  color: #ffd700;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
